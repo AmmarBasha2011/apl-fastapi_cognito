@@ -1,20 +1,20 @@
 {
-  "name": "fastapi_cognito",
-  "package": "fastapi-cognito",
-  "version": "1.0.0",
-  "title": "مكتبة fastapi_cognito — مكتبة fastapi_cognito للغة APL للغة APL",
-  "description": "مكتبة fastapi_cognito للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_cognito.",
-  "entry": "fastapi_cognito_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastapi-cognito"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastapi_cognito"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_cognito"
+ "name": "fastapi_cognito",
+ "package": "fastapi-cognito",
+ "version": "1.0.0",
+ "title": "مكتبة fastapi_cognito للغة APL",
+ "description": "مكتبة fastapi_cognito للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_cognito.",
+ "entry": "fastapi_cognito_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastapi-cognito"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastapi_cognito"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_cognito"
 }
